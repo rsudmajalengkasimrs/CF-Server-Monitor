@@ -1,5 +1,4 @@
 <div align="center">
-
 # CF-Server-Monitor
 
 A lightweight multi-server monitoring dashboard built on Cloudflare Workers, D1, and Durable Objects.
